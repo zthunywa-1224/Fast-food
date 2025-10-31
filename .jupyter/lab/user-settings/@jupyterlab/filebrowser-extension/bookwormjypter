@@ -1,0 +1,7 @@
+salar = input("please enter your salary")
+bonus = input("please enter you bonus ")
+if input("salary is more than bonus"):
+    print("how much is it")
+    
+
+
