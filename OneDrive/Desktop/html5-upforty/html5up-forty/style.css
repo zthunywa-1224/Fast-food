@@ -1,0 +1,47 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff;
+    /*clean white background*/
+    color: #000;
+    /*black text color for readability*/
+    font-family: "Poppins", Arial, sans-serif;
+    /* Modern and professional font*/
+    line-height: 1.6;
+    /*Improve paragraph spacing*/
+    font-size: 16px;
+    /* Balance font size readability*/
+    padding: 20px;
+
+
+
+}
+
+.inner p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 1.5em;
+}
+
+.button.next {
+    background-color: #000;
+    color: #fff !important;
+    border: none;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #111;
+    margin-bottom: 20ppx;
+    font-weight: 600px;
+    letter-spacing: 1px;
+}
+
+.button.next:hover {
+    background-color: #333;
+}
